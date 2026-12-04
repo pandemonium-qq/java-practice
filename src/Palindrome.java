@@ -1,6 +1,6 @@
-public class isPalindrome {
+public class Palindrome {
 
-    public static boolean isPalindrome(String s) {
+    public static boolean Palindrome(String s) {
         for (int i = 0; i < s.length() / 2; i++) {
             if (s.charAt(i) != s.charAt(s.length() -1 -i) ) {
                 return false;
@@ -10,11 +10,11 @@ public class isPalindrome {
     }
     public static void main(String[] args){
         String first = "radar";
-        System.out.println(isPalindrome(first));
+        System.out.println(Palindrome(first));
         String second = "hello";
-        System.out.println(isPalindrome(second));
+        System.out.println(Palindrome(second));
         String third = "";
-        System.out.println(isPalindrome(third));
+        System.out.println(Palindrome(third));
     }
 
 }
