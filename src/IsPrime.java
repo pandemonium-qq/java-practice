@@ -1,5 +1,5 @@
 public class IsPrime {
-    public static boolean IsPriming(int n) {
+    public static boolean PrimeNumbers(int n) {
         if (n < 2) {
             return false;
         }
@@ -11,8 +11,13 @@ public class IsPrime {
         return true;
     }
     public static void main(String[] args) {
-        int n = -7;
-        System.out.println(IsPriming(n));
+        System.out.println(PrimeNumbers(1));
+        System.out.println(PrimeNumbers(5));
+        System.out.println(PrimeNumbers(-8));
+        System.out.println(PrimeNumbers(-7));
+        System.out.println(PrimeNumbers(17));
+        System.out.println(PrimeNumbers(0));
+        System.out.println(PrimeNumbers(25));
     }
 }
 
