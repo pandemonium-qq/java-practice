@@ -21,5 +21,11 @@ public class SecondMax {
     public static void main(String[] args) {
         int[] numbers = {30, 52, 8};
         System.out.println(findSecondMax(numbers));
+        int[] numbers1 = {1,2};
+        System.out.println(findSecondMax(numbers1));
+        int[] numbers2 = {-5, -3, -9};
+        System.out.println(findSecondMax(numbers2));
+        int[] numbers3 = {30, 8, 15, 20, 22, 42};
+        System.out.println(findSecondMax(numbers3));
     }
 }
