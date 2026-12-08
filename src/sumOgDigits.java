@@ -1,7 +1,4 @@
-import java.util.Arrays;
-
 public class sumOgDigits {
-    private static Object revers;
 
     public static int sumOfDigitse(int n) {
         n = Math.abs(n);
@@ -15,7 +12,12 @@ public class sumOgDigits {
 
     public static void main(String[] args) {
         System.out.println(sumOfDigitse(123));
-
+        System.out.println(sumOfDigitse(123));
+        System.out.println(sumOfDigitse(7));
+        System.out.println(sumOfDigitse(0));
+        System.out.println(sumOfDigitse(1000));
+        System.out.println(sumOfDigitse(999));
+        System.out.println(sumOfDigitse(-123));
 
     }
 }
