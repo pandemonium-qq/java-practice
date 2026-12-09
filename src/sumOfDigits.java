@@ -1,4 +1,4 @@
-public class sumOgDigits {
+public class sumOfDigits {
 
     public static int sumOfDigitse(int n) {
         n = Math.abs(n);
