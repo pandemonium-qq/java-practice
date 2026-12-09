@@ -1,6 +1,5 @@
-import java.util.Locale;
 
-public class countChars {
+public class CountChars {
     public static int  countChar(String s, char c){
         int result = 0;
         for(int i = 0; i < s.length();i++){
@@ -16,5 +15,6 @@ public class countChars {
         System.out.println(countChar("Banana", 'z')); // 0
         System.out.println(countChar("", 'z')); // 0
         System.out.println(countChar("zabuza", 'z')); // 2
+        System.out.println(countChar("Banana", 'b')); // 0, регистр важен
     }
 }
